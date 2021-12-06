@@ -9,4 +9,6 @@
 | Garuda        |                    |                 |           |              |              |           |            |              | 
 | Zorin         | Yes                | deb /apt        | Gnome     |Snap          |              |           | 2009       |Starlabs      |
 | MX            |                    |                 |           |              |              |           |            |Starlabs      |
-| Deepin        |                    |                 | DeepinDE(QT)|            |              |           |            |              |
+| Deepin        |                    |                 |           |              |              |           |            |              |
+| Fedora        |                    | rpm/yum         |           |              |              |           |            |              |
+| openSuse      |                    | rpm/yum         |           |              |              |           |            |              |
