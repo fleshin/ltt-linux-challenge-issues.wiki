@@ -5,4 +5,4 @@
 | Mint          | Yes                    | deb / apt       | Gnome /             | Yes?                       | No                       |
 | Manjaro       | Yes                    | arch / pacman   | KDE?                | Yes?                       | No                       |
 | ElementaryOS  | from ubuntu repo/tools?| deb / apt       | Pantheon            | No                         | No                       |
-|               |
+| Drauger OS    |                        |                 |                     |                            |                          |
