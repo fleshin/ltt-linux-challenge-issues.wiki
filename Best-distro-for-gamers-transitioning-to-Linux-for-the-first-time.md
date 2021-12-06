@@ -4,7 +4,7 @@
 | Garuda        | Yes          | arch / pacman   | KDE       | Preinstalled | Zen          |           | 2020       |No            |Yes     |
 | Pop!_OS       | Yes          | deb / apt       | Gnome     |              | external repo|           | 2017       |System76      |Standard|
 | Mint          | Yes          | deb / apt       | Gnome     |              | external repo| 1M        | 2006       |Starlabs      |Yes     |
-| Manjaro       | Yes          | arch / pacman   | Xfce,KDE  |              |              |           |            |Starlabs      |Standard|
+| Manjaro       | Yes          | arch / pacman   | Xfce,KDE  |              |              |           | 2011       |Starlabs      |Standard|
 | ElementaryOS  | Yes          | deb / apt       | Pantheon  | Flatpack .deb| No           |           |            |Starlabs      |Yes     |
 | Zorin         | Yes          | deb / apt       | Gnome     | Snap .deb    |              |           | 2009       |Starlabs      |Yes     |
 | MX            | Yes          | deb / apt       | Xfce      | .deb         |              |           | 2014       |Starlabs      |Standard|
