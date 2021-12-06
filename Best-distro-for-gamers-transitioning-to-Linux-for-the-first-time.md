@@ -4,7 +4,7 @@
 | Pop!_OS       | Yes                | deb / apt       | Gnome     |              | ppa          |           | 2017       |System76      |
 | Mint          | Yes                | deb / apt       | Gnome     |              | ppa          |           |            |Starlabs      |
 | Manjaro       | Yes                | arch / pacman   | Xfce,KDE  |              |              |           |            |Starlabs      |
-| ElementaryOS  | ubuntu repo/tools? | deb / apt       | Pantheon  | Flatpack,.deb| No           |           |            |Starlabs      |
+| ElementaryOS  | ubuntu repo/tools? | deb / apt       | Pantheon  | Flatpack .deb| No           |           |            |Starlabs      |
 | Drauger OS    |                    |                 |           |              | Xanmod       |           |            |              |
 | Garuda        |                    |                 |           |              |              |           |            |              | 
 | Zorin         | Yes                | deb /apt        | Gnome     |Snap          |              |           | 2009       |Starlabs      |
