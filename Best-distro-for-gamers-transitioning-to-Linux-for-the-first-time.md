@@ -5,7 +5,6 @@
 | Mint          | Yes          | deb / apt       | Gnome     |              | external repo|           |            |Starlabs      |
 | Manjaro       | Yes          | arch / pacman   | Xfce,KDE  |              |              |           |            |Starlabs      |
 | ElementaryOS  | Yes?         | deb / apt       | Pantheon  | Flatpack .deb| No           |           |            |Starlabs      |
-| Drauger OS    |              |                 |           |              | Xanmod       |           |            |No            |
 | Garuda        |              |                 |           |              |              |           |            |No            | 
 | Zorin         | Yes          | deb / apt       | Gnome     | Snap .deb    |              |           | 2009       |Starlabs      |
 | MX            |              |                 |           |              |              |           |            |Starlabs      |
