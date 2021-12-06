@@ -12,4 +12,4 @@
 | Deepin        |              |                 |           |              |              |           |            |              |
 | Fedora        |              | rpm/yum         | Gnome     | external repo|external repo | 1.2M      | 2003       |              |
 | openSuse      | external repo| rpm/zypper      | Gnome     |              |              |           | 2005       |              |
-| SteamOS       |              | arch/pacman     |           |              |              |           | 2022?      |              |
+| SteamOS       |              | arch/pacman     |           |              |              |           | 2022?      |SteamDeck     |
