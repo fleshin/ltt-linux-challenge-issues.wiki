@@ -1,7 +1,7 @@
 | Distro        | Prop. Drivers| Package Manager | Default DE| Steam        | Gaming Kernel| User Base | Established|Pre-Installed |
 | -----------   | :-----------:|-----------------|-----------| :---:        |:---:         | :---:     | :---:      |:---:         |
 | Ubuntu        | Yes          | deb / apt       | Gnome     | Snap, .deb   | external repo| 40M       | 2005       |Dell/HP/Lenovo|
-| Pop!_OS       | Ye           | deb / apt       | Gnome     |              | external repo|           | 2017       |System76      |
+| Pop!_OS       | Yes           | deb / apt       | Gnome     |              | external repo|           | 2017       |System76      |
 | Mint          |              | deb / apt       | Gnome     |              | external repo|           |            |Starlabs      |
 | Manjaro       | Yes          | arch / pacman   | Xfce,KDE  |              |              |           |            |Starlabs      |
 | ElementaryOS  | Yes?         | deb / apt       | Pantheon  | Flatpack .deb| No           |           |            |Starlabs      |
