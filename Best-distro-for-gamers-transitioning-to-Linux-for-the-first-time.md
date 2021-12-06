@@ -11,5 +11,5 @@
 | MX            |                    |                 |           |              |              |           |            |Starlabs      |
 | Deepin        |                    |                 |           |              |              |           |            |              |
 | Fedora        |                    | rpm/yum         | Gnome     | external repo|external repo | 1.2M      | 2003       |              |
-| openSuse      |                    | rpm/yum         |           |              |              |           |            |              |
+| openSuse      |                    | rpm/zypper      |           |              |              |           | 2005       |              |
 | SteamOS       |                    | arch/pacman     |           |              |              |           |            |              |
