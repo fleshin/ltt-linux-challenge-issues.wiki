@@ -7,7 +7,7 @@
 | ElementaryOS  | Yes?         | deb / apt       | Pantheon  | Flatpack .deb| No           |           |            |Starlabs      |Yes     |
 | Garuda        |              |                 |           |              |              |           |            |No            |Yes     |
 | Zorin         | Yes          | deb / apt       | Gnome     | Snap .deb    |              |           | 2009       |Starlabs      |Yes     |
-| MX            |              |                 | Xfce      |              |              |           | 2014       |Starlabs      |Standard|
+| MX            |              | deb / apt       | Xfce      |              |              |           | 2014       |Starlabs      |Standard|
 | Deepin        | No           | deb / apt       | DeepinDE  | .deb         |              |           | 2011       |Huawei        |Yes     |
 | Fedora        | External Repo| rpm / yum       | Gnome     | external repo|external repo | 1.2M      | 2003       |No            |Standard|
 | openSuse      | External Repo| rpm / zypper    | Gnome     | external repo|external repo | ??        | 2005       |No            |Standard|
