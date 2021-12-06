@@ -7,6 +7,6 @@
 | ElementaryOS  | ubuntu repo/tools? | deb / apt       | Pantheon  | Flatpack,.deb| No           |           |            |Starlabs      |
 | Drauger OS    |                    |                 |           |              | Xanmod       |           |            |              |
 | Garuda        |                    |                 |           |              |              |           |            |              | 
-| Zorin         |                    |                 | Gnome     |              |              |           | 2009       |Starlabs      |
+| Zorin         | Yes                |                 | Gnome     |              |              |           | 2009       |Starlabs      |
 | MX            |                    |                 |           |              |              |           |            |Starlabs      |
 | Deepin        |                    |                 | DeepinDE(QT)|            |              |           |            |              |
