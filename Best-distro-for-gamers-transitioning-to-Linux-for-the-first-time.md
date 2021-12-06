@@ -9,7 +9,7 @@
 | Garuda        |              |                 |           |              |              |           |            |No            | 
 | Zorin         | Yes          | deb / apt       | Gnome     | Snap .deb    |              |           | 2009       |Starlabs      |
 | MX            |              |                 |           |              |              |           |            |Starlabs      |
-| Deepin        | No           | deb / apt       | DeepinDE  | .deb         |              |           |            |Huawei        |
+| Deepin        | No           | deb / apt       | DeepinDE  | .deb         |              |           | 2004       |Huawei        |
 | Fedora        | External Repo| rpm / yum       | Gnome     | external repo|external repo | 1.2M      | 2003       |No            |
 | openSuse      | External Repo| rpm / zypper    | Gnome     | external repo|external repo | ??        | 2005       |No            |
 | SteamOS       | Yes          | arch / pacman   |           |              |              |           | 2022?      |SteamDeck     |
