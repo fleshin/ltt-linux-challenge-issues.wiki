@@ -10,5 +10,5 @@
 | Zorin         | Yes                | deb /apt        | Gnome     |Snap          |              |           | 2009       |Starlabs      |
 | MX            |                    |                 |           |              |              |           |            |Starlabs      |
 | Deepin        |                    |                 |           |              |              |           |            |              |
-| Fedora        |                    | rpm/yum         |           |              |              |           |            |              |
+| Fedora        |                    | rpm/yum         | Gnome     |              |              |           | 2003       |              |
 | openSuse      |                    | rpm/yum         |           |              |              |           |            |              |
