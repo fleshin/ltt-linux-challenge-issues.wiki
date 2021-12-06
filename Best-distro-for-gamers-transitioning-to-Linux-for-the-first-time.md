@@ -9,4 +9,4 @@
 | Garuda        |                    |                 |           |              |              |           |            |              | 
 | Zorin         |                    |                 |           |              |              |           | 2009       |Starlabs      |
 | MX            |                    |                 |           |              |              |           |            |Starlabs      |
-| Deepin        |                    |                 | Deepin DE (QT)|          |              |           |            |              |
+| Deepin        |                    |                 | DeepinDE(QT)|            |              |           |            |              |
