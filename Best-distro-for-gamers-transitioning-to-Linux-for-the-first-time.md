@@ -9,4 +9,4 @@
 | Garuda        |                    |                 |           |              |              |           |            |              | 
 | Zorin         |                    |                 |           |              |              |           |            |Starlabs      |
 | MX            |                    |                 |           |              |              |           |            |Starlabs      |
-| Deepin        |                    |                 |           |              |              |           |            |              |
+| Deepin        |                    |                 | Deepin DE (QT)|          |              |           |            |              |
