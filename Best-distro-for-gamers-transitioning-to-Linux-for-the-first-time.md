@@ -12,3 +12,4 @@
 | Deepin        |                    |                 |           |              |              |           |            |              |
 | Fedora        |                    | rpm/yum         | Gnome     |              |              |           | 2003       |              |
 | openSuse      |                    | rpm/yum         |           |              |              |           |            |              |
+| SteamOS       |                    | arch/pacman     |           |              |              |           |            |              |
