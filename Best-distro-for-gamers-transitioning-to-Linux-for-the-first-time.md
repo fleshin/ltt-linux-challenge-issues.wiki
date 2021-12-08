@@ -9,6 +9,6 @@
 | Zorin         | Yes          | deb / apt       | Gnome     | Snap .deb    |              |           | 2009       |Starlabs      |Yes     |
 | MX            | Yes          | deb / apt       | Xfce      | .deb         |              |           | 2014       |Starlabs      |Standard|
 | Deepin        | No           | deb / apt       | DeepinDE  | .deb         |              |           | 2011       |Huawei        |Yes     |
-| Fedora        | External Repo| rpm / yum       | Gnome     | external repo|external repo | 1.2M      | 2003       |No            |Standard|
+| Fedora        | External Repo| rpm / yum       | Gnome     | external repo|external repo | 1.2M      | 2003       |Lenovo        |Standard|
 | openSuse      | External Repo| rpm / zypper    | Gnome     | external repo|external repo |           | 2005       |No            |Standard|
 | SteamOS       | Yes          | arch / pacman   |           |              |              |           | 2022?      |SteamDeck     |Yes     |
